@@ -10,3 +10,5 @@
 npm i -g https://github.com/BozhongFE/bz-cli
 bz <command> [options]
 ```
+
+具体命令请查看右侧导航栏
