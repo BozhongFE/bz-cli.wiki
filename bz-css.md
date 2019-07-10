@@ -29,55 +29,43 @@ bz less [options]
 
 ### [options]
 
-+ -w, --watch
-
++ -w, --watch  
 监听文件变化，内部监听 `./**/*.css`
 
 ### package.json
 
-+ package.json.browserslist
-
++ package.json.browserslist  
 内置了 [`autoprefixer`](https://github.com/postcss/autoprefixer) 来处理浏览器前缀兼容问题，参数可以配置到这里
 
-+ package.json.application {object}
-
++ package.json.application {object}  
 `bz-cli` 的配置项内容
 
-+ package.json.application.css {array[object]}
-
++ package.json.application.css {array[object]}  
 `css` 命令对应的配置项，详细请看下面
 
 ### package.json.application.css
 
-+ css[].debug {boolean}
-
++ css[].debug {boolean}  
 `debug` 模式，默认值：`true`
 ps: `application.debug` < `application.css[].debug`
 
-+ css[].from {array[string]}
-
++ css[].from {array[string]}  
 `css` 的源文件，需为数组
 
-+ css[].to {string}
-
++ css[].to {string}  
 `css` 的目标文件
 
-+ css[].concat {object}
-
++ css[].concat {object}  
 合并 `css` 的配置项，[`gulp-concat`](https://github.com/gulp-community/gulp-concat)
 
-+ css[].cssmin {boolean}
-
++ css[].cssmin {boolean}  
 是否压缩 `css`，默认值：`false`
 
-+ css[].cleanCSS {object}
-
++ css[].cleanCSS {object}  
 压缩 `css` 的配置项，[`clean-css`](https://github.com/jakubpawlowicz/clean-css)
 
-+ css[].header {string}
-
++ css[].header {string}  
 支持 `css` 头部注释自定义，[`gulp-header`](https://github.com/tracker1/gulp-header) 
 
-+ css[].base64 {object}
-
++ css[].base64 {object}  
 默认小图转 `base64` 的配置项，[`gulp-base64`](https://github.com/Wenqer/gulp-base64)
