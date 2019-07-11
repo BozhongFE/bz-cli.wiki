@@ -1,6 +1,6 @@
 ## bz css [options]
 
-根据当前项目下的 package.json.application.css[] 配置编译 `css`
+合并压缩，根据当前项目下的 package.json.application.css[] 配置编译 `css`
 
 ```bash
 bz less [options]
