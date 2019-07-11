@@ -1,6 +1,6 @@
 ## js
 
-根据当前项目下的 package.json.application.js[] 配置合并压缩 `js`
+合并压缩，根据当前项目下的 package.json.application.js[] 配置合并压缩 `js`
 
 ```bash
 bz js [options]
