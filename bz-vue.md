@@ -1,4 +1,4 @@
-## bz less <template-name>
+## bz vue <template-name>
 
 对 vue-cli@3.x 模板进行二次定制化，使之符合团队模板开发
 
