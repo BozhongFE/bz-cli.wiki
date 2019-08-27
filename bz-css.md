@@ -3,7 +3,7 @@
 合并压缩，根据当前项目下的 package.json.application.css[] 配置编译 `css`
 
 ```bash
-bz less [options]
+bz css [options]
 ```
 
 配置规范如下：
@@ -12,7 +12,7 @@ bz less [options]
   "name": "project name",
   ...
   "application": {
-    "less": [
+    "css": [
       {
         "from": [
           "css/header.css",
